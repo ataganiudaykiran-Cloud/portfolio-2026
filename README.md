@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # My Personal Portfolio Website
 
@@ -17,3 +18,7 @@ A personal portfolio website built using HTML, CSS and JavaScript.
 ## AWS Hosting
 
 Hosted using Amazon S3 Static Website Hosting.
+=======
+# portfolio-2026
+portfolio-2026
+>>>>>>> fbfffe5cfa5ddc2f4773d8eee31046bf81bfcfe8
